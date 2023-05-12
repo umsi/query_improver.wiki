@@ -4,7 +4,7 @@
 * Background: run query
 * Label some of the results
 * Rinse and repeat
-* Create front-end specs doc (see related Wiki page)
+* Create front-end specs doc (see [related Wiki page](https://github.com/umsi/query_improver/wiki/Front-end-specifications))
 
 # Step 2: Add backend
 * Later, we will add a backend that does the querying. At that point, the front end will switch from directly communicating with the reddit API to communicating with the server. We will implement the server using Django or nextJS, deployed using heroku via Github.
