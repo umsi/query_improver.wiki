@@ -29,6 +29,6 @@ For this task, we won’t need a backend. Instead, use nextJS or something simil
 
 Add additional text to go with the visual mockup explaining content and interactions
 
-## Useful Reddit URLs
+# Useful Reddit URLs
 * https://www.reddit.com/wiki/search/
 * https://www.reddit.com/dev/api/#GET_search
