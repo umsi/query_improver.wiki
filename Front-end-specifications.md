@@ -13,3 +13,5 @@ We can attach visual mockup files directly to this page.
 
 For example:
 <img width="1181" alt="Simplified Version build 3 (2022-11-21)" src="https://github.com/umsi/query_improver/assets/48259275/aadebf52-36f7-44d1-b317-2914c89efe92">
+
+* For displaying any Reddit comment, use the [oEmbed](https://github.com/reddit-archive/reddit/wiki/oEmbed)
