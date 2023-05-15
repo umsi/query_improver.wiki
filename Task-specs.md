@@ -1,5 +1,5 @@
 # Getting started
-* Create your own fork of the repo
+* Create your own fork of this repo
 * Look at the other documentation in this [Wiki](https://github.com/umsi/query_improver/wiki)
 * We will use Git functions (like [Issues](https://github.com/umsi/query_improver/issues) and the [Project](https://github.com/umsi/query_improver/projects) tools) to keep track of tasks, progress, issues, etc. Please make sure you understand how these functions work.
 
@@ -28,6 +28,9 @@
     * Have the static list for "Modification 1" include some new IDs not returned for "Query" and have it exclude some that were returned for "Query". Similarly for Modification 2.
 * Use the reddit [oEmbed](https://github.com/reddit-archive/reddit/wiki/oEmbed) to display the query results
 * For initial state, have initial "Query" and some labels (+ or -) for some of the posts returned by that query
+* Provide documentation
+    * Write compilation and deployment steps needed for someone to run the demo, as a new page in this wiki
+* Submit a pull request
 
 ## Second Task: Get it Working with the real reddit API
 * Sign for a reddit api key
