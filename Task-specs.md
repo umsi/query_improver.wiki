@@ -29,7 +29,7 @@
 * Use the reddit [oEmbed](https://github.com/reddit-archive/reddit/wiki/oEmbed) to display the query results
 * For initial state, have initial "Query" and some labels (+ or -) for some of the posts returned by that query
 * Provide documentation
-    * Write compilation and deployment steps needed for someone to run the demo, as a new page in this wiki
+    * Write compilation and deployment steps needed for someone to run the demo, as a README.md at the top level of the directory where you put your code.
 * Submit a pull request
 
 ## Second Task: Get it Working with the real reddit API
