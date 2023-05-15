@@ -3,39 +3,40 @@
 * Look at the other documentation in this [Wiki](https://github.com/umsi/query_improver/wiki)
 * We will use Git functions (like [Issues](https://github.com/umsi/query_improver/issues) and the [Project](https://github.com/umsi/query_improver/projects) tools) to keep track of tasks, progress, issues, etc. Please make sure you understand how these functions work.
 
-## Visualization of query improvement process
+##  Mockup of MVP
 (TKTK insert correct mockup)
 <img width="1181" alt="Simplified Version build 3 (2022-11-21)" src="https://github.com/umsi/query_improver/assets/48259275/aadebf52-36f7-44d1-b317-2914c89efe92">
 
-## Here are the interactions we want to enable through this interface:
-* Create query
-* Improve query
-* (Background) Run query
-* See query results
-* Label some of the results
-* Repeat any of these processes
-* etc.
+## When the MVP is Complete, the following demo will be possible
+* Initial state: a pre-popualted starter query with some resulting posts having pre-populated user labels
+* User clicks "submit"
+* Query is run against reddit with results shown in results pane (only "Newly matched" results exist at this point)
+* User labels more of the results
+* User modifies the query
+    * query diff is shown to the user 
+* Modified query is run against reddit; results shown in results pane ("Newly matched" plus possibly "Previously matched" and "Newly removed")
+* User labels more of the results
+* User saves the modified query
+* User modifies the query (starting from modified)
+* Query is run against reddit; results shown (now there can also be posts in category "Unmatched (but maybe should be)"; these are things from the original query that were "Newly removed" by the second query, which was saved, and which are also not retrieved by the latest query)
 
-# Task
+## First Task: Fake the Reddit API and Make the Front End Work
 
-## Steps for this task
-* Get an understanding of the overall plan of the query improvement process, based on our [visualization](https://github.com/umsi/query_improver/wiki/Task-specs#visualization-of-query-improvement-process)
-* next step
-* etc.
+* Produce an interface look and feel based on the mockup
+* Create a mock reddit API that responds to only three canned reddit query strings, which I'll refer to as "Query", "Modification 1", and "Modification 2"
+    * For each, have the mock API return a static list of reddit post IDs
+    * Have the static list for "Modification 1" include some new IDs not returned for "Query" and have it exclude some that were returned for "Query". Similarly for Modification 2.
+* Use the reddit [oEmbed](https://github.com/reddit-archive/reddit/wiki/oEmbed) to display the query results
+* For initial state, have initial "Query" and some labels (+ or -) for some of the posts returned by that query
 
-
-TKTK FOR CSMR: Add additional text to go with the visual mockup explaining content and interactions
-
-
-## Running queries
-For this task, we won’t need a backend. Instead, use nextJS or something similar in the following way:
-* Run queries directly against the reddit API
-  * For displaying any Reddit comment, use the [oEmbed](https://github.com/reddit-archive/reddit/wiki/oEmbed)
-  * See below for other [useful Reddit links](https://github.com/umsi/query_improver/wiki/Task-specs#useful-reddit-urls)
-* nextJS can act as a server to do the oAuth stuff that is necessary
+## Second Task: Get it Working with the real reddit API
+* Sign for a reddit api key
+* Get oauth working to allow queries from browser
+  * may require using nextJS or similar to act as a server responding to oauth requests from reddit
+* Use the reddit API to run queries
+* See below for other [useful Reddit links](https://github.com/umsi/query_improver/wiki/Task-specs#useful-reddit-urls)
 * Save query results in a local front-end cache for the duration of the session
 * Don’t worry about saving any results between sessions because the demo restarts whenever you do a new session
-
 
 
 # Useful Reddit URLs
