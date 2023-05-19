@@ -9,15 +9,18 @@
 
 ## When the MVP is Complete, the following demo will be possible
 * Initial state: a pre-popualted starter query with some resulting posts having pre-populated user labels
+  * subreddit:science autism AND vaccine
 * User clicks "submit"
 * Query is run against reddit with results shown in results pane (only "Newly matched" results exist at this point)
 * User labels more of the results
 * User modifies the query
+    * subreddit:science (autism OR asd) AND vaccine
     * query diff is shown to the user 
 * Modified query is run against reddit; results shown in results pane ("Newly matched" plus possibly "Previously matched" and "Newly removed")
 * User labels more of the results
 * User saves the modified query
 * User modifies the query (starting from modified)
+    * subreddit:science (autism OR asd) AND vaccine AND (NOT hoax)
 * Query is run against reddit; results shown (now there can also be posts in category "Unmatched (but maybe should be)"; these are things from the original query that were "Newly removed" by the second query, which was saved, and which are also not retrieved by the latest query)
 
 ## First Task: Fake the Reddit API and Make the Front End Work
@@ -25,6 +28,7 @@
 * Produce an interface look and feel based on the mockup
 * Create a mock reddit API that responds to only three canned reddit query strings, which I'll refer to as "Query", "Modification 1", and "Modification 2"
     * For each, have the mock API return a static list of reddit post IDs
+        * run the three mock queries once against the reddit API to get lists of first, say, 50 results for each and save these for the demo
     * Have the static list for "Modification 1" include some new IDs not returned for "Query" and have it exclude some that were returned for "Query". Similarly for Modification 2.
 * Use the reddit [oEmbed](https://github.com/reddit-archive/reddit/wiki/oEmbed) to display the query results
 * For initial state, have initial "Query" and some labels (+ or -) for some of the posts returned by that query
