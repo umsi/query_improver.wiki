@@ -4,9 +4,9 @@
 * We will use Git functions (like [Issues](https://github.com/umsi/query_improver/issues) and the [Project](https://github.com/umsi/query_improver/projects) tools) to keep track of tasks, progress, issues, etc. Please make sure you understand how these functions work.
 
 ##  Mockup of MVP
-[Figma file](https://www.figma.com/proto/A7SPlsue9X4hn1646fHiIR/Keyword-Generation?page-id=431%3A292&type=design&node-id=442-292&viewport=412%2C764%2C0.7&scaling=min-zoom)
+[Figma file](https://www.figma.com/file/A7SPlsue9X4hn1646fHiIR/Keyword-Generation?type=design&node-id=452%3A294&t=rEENikUyQQLWvoFf-1)
 
-<img width="830" alt="query and results" src="https://github.com/umsi/query_improver/assets/48259275/2eee9228-8eff-42c4-be1e-3c3dc0e561cb">
+<img width="1512" alt="Query Improvement Interface" src="https://github.com/umsi/query_improver/assets/48259275/b0bc470a-c38e-4bc5-9893-273015b56e29">
 
 ## When the MVP is Complete, the following demo will be possible
 * Initial state: a pre-popualted starter query with some resulting posts having pre-populated user labels
